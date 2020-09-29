@@ -159,3 +159,43 @@ Result
     }
 }
 ```
+
+### GET: `/user/email?email=atest@gamil.com`
+`Description: Show user info of user email in param`<br>
+```json
+Result
+{
+  "error": 0,
+  "message": "",
+  "data": {
+    "user": {
+      "_id": "EAUkP97n5DRyhj8oPEYI",
+      "email": "atest@gmail.com",
+      "profilePicLink": "https://s120-ava-talk.zadn.vn/5/2/8/8/6/120/26499c69033910855599f9a359ee8386.jpg",
+      "username": "atest",
+      "id": "EAUkP97n5DRyhj8oPEYI"
+    }
+  }
+}
+```
+
+
+### GET: `/user/id?id=EAUkP97n5DRyhj8oPEYI`
+`Description: Show user info of user email in param`<br>
+```json
+Result
+{
+  "error": 0,
+  "message": "",
+  "data": {
+    "user": {
+      "_id": "EAUkP97n5DRyhj8oPEYI",
+      "email": "atest@gmail.com",
+      "profilePicLink": "https://s120-ava-talk.zadn.vn/5/2/8/8/6/120/26499c69033910855599f9a359ee8386.jpg",
+      "username": "atest",
+      "id": "EAUkP97n5DRyhj8oPEYI"
+    }
+  }
+}
+```
+
